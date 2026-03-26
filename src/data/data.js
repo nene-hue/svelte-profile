@@ -1,6 +1,6 @@
 const META = {
 	creation_year: 2025,
-	src: 'https://github.com/nene-hue'
+	src: 'https://github.com/nene-hue/svelte-profile'
 };
 
 const PERSONAL = {
@@ -71,6 +71,20 @@ const ABOUT = {
 			graduationDate: '2025',
 			photo: { src: '/photos/shecodes.png', alt: 'Otto-von' }
 		},
+		{
+			id: 2,
+			school: 'Tshwane North TVET College',
+			degree: 'Diploma in Clothing Production',
+			graduationDate: '2022',
+			photo: { src: '/photos/tnc.png', alt: 'Otto-von' }
+		},
+		{
+			id: 3,
+			school: 'TownView High School',
+			degree: 'Matric',
+			graduationDate: '2018',
+			photo: { src: '/photos/high.jpg', alt: 'Otto-von' }
+		}
 		
 	],
 	skills :[
